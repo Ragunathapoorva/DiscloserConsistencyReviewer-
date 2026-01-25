@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>VeridiCheck – ESG Disclosure Integrity Platform</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="bg-gradient-to-br from-blue-50 via-white to-green-50 min-h-screen">
+
+  <!-- HEADER -->
+  <header class="text-center py-10">
+    <h1 class="text-4xl font-extrabold tracking-tight">VeridiCheck</h1>
+    <p class="text-gray-600 mt-3 text-lg">
+      AI-Powered ESG Disclosure Consistency Reviewer
+    </p>
+  </header>
+
+  <!-- UPLOAD SECTION -->
+  <section id="upload-section" class="container mx-auto px-6 pb-16">
+    <div class="grid md:grid-cols-2 gap-8">
+
+      <div class="upload-card">
+        <h2>Disclosure Report</h2>
+        <p class="text-gray-500 mb-4">
+          Upload sustainability / ESG disclosure document
+        </p>
+        <input type="file" id="disclosureFile" />
+      </div>
+
+      <div class="upload-card">
+        <h2>Ledger / Evidence Data</h2>
+        <p class="text-gray-500 mb-4">
+          Upload financial ledger or operational data
+        </p>
+        <input type="file" id="ledgerFile" />
+      </div>
+
+    </div>
+
+    <div class="text-center mt-10">
+      <button id="runBtn" class="primary-btn" disabled>
+        Run AI Verification
+      </button>
+    </div>
+  </section>
+
+  <!-- PROCESSING SECTION -->
+  <section id="processing-section" class="hidden text-center py-20">
+    <div class="loader mx-auto mb-8"></div>
+    <h2 class="text-2xl font-bold">AI Analysis in Progress</h2>
+    <p class="text-gray-500 mt-3">
+      Extracting • Cross-Validating • Auditing Claims
+    </p>
+  </section>
+
+  <!-- RESULTS SECTION -->
+  <section id="results-section" class="hidden container mx-auto px-6 pb-20">
+
+    <h2 class="text-3xl font-bold mb-10">Audit Results</h2>
+
+    <!-- SUMMARY STATS -->
+    <div class="grid md:grid-cols-4 gap-6 mb-12">
+      <div class="stat-card">
+        <p>Consistency Score</p>
+        <h3 class="text-green-600">87%</h3>
+      </div>
+      <div class="stat-card">
+        <p>Total Claims</p>
+        <h3>42</h3>
+      </div>
+      <div class="stat-card">
+        <p>Issues Found</p>
+        <h3 class="text-yellow-600">12</h3>
+      </div>
+      <div class="stat-card">
+        <p>Critical Mismatches</p>
+        <h3 class="text-red-600">2</h3>
+      </div>
+    </div>
+
+    <!-- ISSUE LIST -->
+    <div class="bg-white rounded-xl shadow-lg p-6">
+      <h3 class="text-xl font-bold mb-6">Detected Issues</h3>
+
+      <ul class="space-y-4">
+        <li class="issue-item critical">
+          <strong>Energy Usage Overstatement</strong>
+          <p>Reported renewable usage exceeds ledger evidence by 18%</p>
+        </li>
+
+        <li class="issue-item warning">
+          <strong>Water Consumption Data Gap</strong>
+          <p>Quarter-3 water data missing from ledger</p>
+        </li>
+
+        <li class="issue-item info">
+          <strong>Supplier ESG Certification</strong>
+          <p>2 suppliers lack verified sustainability certification</p>
+        </li>
+      </ul>
+    </div>
+
+  </section>
+
+  <script src="script.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+
+</body>
+</html>

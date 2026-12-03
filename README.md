@@ -153,7 +153,7 @@ npm run dev
 # Backend
 npm install
 node server.js
-
+```
 🔹 Folder Structure (Simplified)
 disclosure-reviewer/
 │
@@ -168,6 +168,7 @@ disclosure-reviewer/
 │   └── server.js
 │
 └── README.md
+```
 
 
 
